@@ -25,7 +25,7 @@ Or alternatively just use Node
 - topic has multiple partitions
 - consumers read messages using consumer groups
 
-![Diagram](./assets/diagram.png)
+![Diagram](./assets/diagram2.png)
 
 
 ## Concepts
